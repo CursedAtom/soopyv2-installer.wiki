@@ -158,7 +158,7 @@ Waypoints for P3 F7 / M7 - Shows waypoints for unfinished terminals in stage 3 o
 
 Show how many terminals / devices all players did - Tells you how many terminals / devices all players did at the end of stage 3 in the f7 / m7 boss fight
 
-Ice Spray dop ping - Shows a big title on your screen when you drop an ice spray wand
+Ice Spray drop ping - Shows a big title on your screen when you drop an ice spray wand
 
 M3 / f3 gaurdian hp - Shows how many hp the guardians have on top of the guardians
 
@@ -331,7 +331,7 @@ Soulflow location - Allows you to edit the location of your soulflow counter
 
 Show lobby tps - Shows the tps of your lobby (best = 20)
 
-Show wither impact colldown - Shows a timer on your screen for the wither impact ability on your hyperion
+Show wither impact cooldown - Shows a timer on your screen for the wither impact ability on your hyperion
 
 Show current playing spotify song - Shows the current song that is playing on the desktop version of spotify on your screen
 
