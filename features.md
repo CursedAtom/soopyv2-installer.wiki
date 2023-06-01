@@ -1,3 +1,6 @@
+# SoopyV2 Features:
+## Huge shoutout goes to blubbie#4249 for making this
+
 <details>
 <summary>
 
