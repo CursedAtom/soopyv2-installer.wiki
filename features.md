@@ -147,7 +147,6 @@ Bonzo mask proc’ed alert - Shows a title on your screen when your bonzo mask p
 
 Bonzo mask proc’ed message - Allows you to change the title that appears on your screen when your bonzo mask procs
 
-
 Spirit mask proc’ed alert - Shows a title on your screen when your spirit mask procs
 
 Spirit mask proc’ed message - Allows you to change the title that appears on your screen when your spirit mask procs
@@ -408,6 +407,7 @@ Hud location – allows you to change the location of the show compact progress 
 Only show compact progress when its above 0 – hides the compact counter if it’s 0
 
 Show $/h made from gemstone mining - shows how much money you will make per hour whilst gemstone mining on your screen
+
 Hud location – allows you to change the location of the show $/h made from gemstone mining
 
 Force npc price - Uses the npc sell price for the show $/h made from gemstone mining (more accurate for ironman players)
