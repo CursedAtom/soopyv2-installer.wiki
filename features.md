@@ -322,7 +322,7 @@ Scan pets menu gui for selected pet - Can be disabled for less lag in the pets m
 
 Show location - Shows you location (x, y, z) on your screen
 
-Show soulfloww - Shows your internalized soulflow on your screen
+Show soulflow - Shows your internalized soulflow on your screen
 
 Show when 0 soulflow - Shows / hides your soulflow counter if you have 0 internalized soulflow
 
