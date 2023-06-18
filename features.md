@@ -425,7 +425,7 @@ Alert when all 4 tools in inventory – alerts you when you have all the tools i
 <details>
 <summary>
 
-Nether
+Ooga Booga Nether
 -------------------------------------------------------
 
 </summary>
