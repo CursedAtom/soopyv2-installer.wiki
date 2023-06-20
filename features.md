@@ -593,7 +593,7 @@ Show guild message – change if it should show guild join / leave messages
 
 Show pet level message – change if it should show pet level up messages
 
-Remove limited tp msg – completely removes the ‘there are block in the way’ messages
+Remove limited tp msg – completely removes the ‘there are blocks in the way’ messages
 
 Show autopet rule – change if it should show autopet rule messages
 
